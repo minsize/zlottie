@@ -1,0 +1,31 @@
+{
+  "name": "@minsize/rlottie",
+  "description": "Универсальный плеер Lottie-анимаций",
+  "author": {
+    "name": "Egor Kytyukov",
+    "url": "https://vk.com/xuserz"
+  },
+  "license": "ISC",
+  "keywords": [
+    "lottie"
+  ],
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/main.js",
+  "types": "./dist/main.d.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc",
+    "build-demo": "BUILD=demo vite build",
+    "watch": "vite build --watch --no-emptyOutDir",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^4.6.4",
+    "vite": "^3.2.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/APITEAMRU/twa-bridge.git"
+  }
+}
